@@ -1,7 +1,7 @@
 {
   "block_id": "hitchhikertothefuture-substack",
-  "generated_at": "2026-11-09T19:52:05Z",
-  "post_count": 122,
+  "generated_at": "2026-11-16T19:39:12Z",
+  "post_count": 123,
   "posts": [
     {
       "markdown_path": "posts/2025-06-04-coming-soon.md",
@@ -978,6 +978,14 @@
       "timestamp": "2026-09-28T20:55:32Z",
       "title": "Eacc What It Means Why Its Awesome",
       "uri": "https://hitchhikertothefuture.substack.com/p/eacc-what-it-means-why-its-awesome"
+    },
+    {
+      "markdown_path": "posts/2026-11-10-the-enchanted-tribute.md",
+      "record_id": "s01-substack-r000123",
+      "source_id": "https://hitchhikertothefuture.substack.com/p/the-enchanted-tribute",
+      "timestamp": "2026-11-10T12:44:02Z",
+      "title": "The Enchanted Tribute",
+      "uri": "https://hitchhikertothefuture.substack.com/p/the-enchanted-tribute"
     }
   ],
   "publication": "https://hitchhikertothefuture.substack.com",

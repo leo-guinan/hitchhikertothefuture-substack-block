@@ -1,10 +1,10 @@
 {
-  "created_at": "2026-11-09T19:52:05Z",
+  "created_at": "2026-11-16T19:39:12Z",
   "evidence": [
     "block.json",
     "index.json",
     "receipts/scrape_completeness_report.json"
   ],
   "promise": "Mirror Substack archive into markdown/raw files and produce a Data Mine block.",
-  "result": "Mirrored 122 posts from https://hitchhikertothefuture.substack.com; completeness_gate_passed=True."
+  "result": "Mirrored 123 posts from https://hitchhikertothefuture.substack.com; completeness_gate_passed=True."
 }

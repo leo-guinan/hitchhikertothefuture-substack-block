@@ -1,6 +1,6 @@
 {
   "block_id": "hitchhikertothefuture-substack",
-  "created_at": "2026-11-09T19:52:05Z",
+  "created_at": "2026-11-16T19:39:12Z",
   "records": [
     {
       "metadata": {
@@ -2197,6 +2197,24 @@
       "timestamp": "2026-09-28T20:55:32Z",
       "title": "Eacc What It Means Why Its Awesome",
       "uri": "https://hitchhikertothefuture.substack.com/p/eacc-what-it-means-why-its-awesome"
+    },
+    {
+      "metadata": {
+        "comment_count": null,
+        "markdown_path": "posts/2026-11-10-the-enchanted-tribute.md",
+        "raw_path": "raw/https-hitchhikertothefuture-substack-com-p-the-enchanted-tribute.json",
+        "reaction_count": null,
+        "slug": "the-enchanted-tribute",
+        "subtitle": "",
+        "wordcount": null
+      },
+      "record_id": "s01-substack-r000123",
+      "source_id": "https://hitchhikertothefuture.substack.com/p/the-enchanted-tribute",
+      "source_type": "substack",
+      "text": "The Enchanted Tribute",
+      "timestamp": "2026-11-10T12:44:02Z",
+      "title": "The Enchanted Tribute",
+      "uri": "https://hitchhikertothefuture.substack.com/p/the-enchanted-tribute"
     }
   ],
   "schema_version": "datamine.block.v1",
